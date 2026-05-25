@@ -1,2 +1,16 @@
-# ecommerce-reconciliation-tool
-Automation tool for e-commerce reconciliation, settlement matching, profit analysis and TDS/TCS reporting. Includes SKU-level analytics, CSV/Excel processing, dashboard reporting and automated business insights using Excel, VBA, HTML and JavaScript.
+# E-Commerce Reconciliation Automation
+
+This project helps automate:
+- Settlement reconciliation
+- GST reporting
+- TDS/TCS calculation
+- SKU summary reporting
+- Excel automation workflows
+
+Tools used:
+- Excel
+- VBA
+- HTML
+- Python
+
+Designed for accounting and e-commerce operations.
